@@ -162,6 +162,8 @@ collections:
     output: true
   projects:
     output: true
+  awards:
+    output: true
 
 # -----------------------------------------------------------------------------
 # Jekyll settings
