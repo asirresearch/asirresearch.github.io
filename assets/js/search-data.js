@@ -73,7 +73,22 @@ ninja.data = [{
             window.open("https://medium.com/@al-folio/displaying-external-posts-on-your-al-folio-blog-b60a1d241a0a?source=rss-17feae71c3c4------2", "_blank");
           
         },
-      },{id: "books-tutorials-of-raicom-with-ros1",
+      },{id: "awards-2024",
+          title: '2024',
+          description: "Awards and honors received in 2024.",
+          section: "Awards",handler: () => {
+              window.location.href = "/award/2024/";
+            },},{id: "awards-2025",
+          title: '2025',
+          description: "Awards and honors received in 2025.",
+          section: "Awards",handler: () => {
+              window.location.href = "/award/2025/";
+            },},{id: "awards-2026",
+          title: '2026',
+          description: "Awards and honors received in 2026.",
+          section: "Awards",handler: () => {
+              window.location.href = "/award/2026/";
+            },},{id: "books-tutorials-of-raicom-with-ros1",
           title: 'Tutorials of RAICOM with ROS1',
           description: "",
           section: "Books",handler: () => {
