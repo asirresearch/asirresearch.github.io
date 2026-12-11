@@ -30,6 +30,13 @@ ninja.data = [{
           handler: () => {
             window.location.href = "/news/";
           },
+        },{id: "nav-award",
+          title: "award",
+          description: "awards and honors received by the ASIR Group.",
+          section: "Navigation",
+          handler: () => {
+            window.location.href = "/award/";
+          },
         },{id: "dropdown-bookshelf",
               title: "bookshelf",
               description: "",
