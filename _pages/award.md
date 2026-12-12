@@ -3,8 +3,7 @@ layout: page
 title: award
 permalink: /award/
 description: awards and honors received by the ASIR Group.
-nav: true
-nav_order: 5
+nav: false
 ---
 
 <div class="row row-cols-1 row-cols-md-3">
