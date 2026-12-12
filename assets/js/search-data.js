@@ -30,13 +30,6 @@ ninja.data = [{
           handler: () => {
             window.location.href = "/news/";
           },
-        },{id: "nav-award",
-          title: "award",
-          description: "awards and honors received by the ASIR Group.",
-          section: "Navigation",
-          handler: () => {
-            window.location.href = "/award/";
-          },
         },{id: "dropdown-bookshelf",
               title: "bookshelf",
               description: "",
@@ -50,6 +43,13 @@ ninja.data = [{
               section: "Dropdown",
               handler: () => {
                 window.location.href = "/people/";
+              },
+            },{id: "dropdown-award",
+              title: "award",
+              description: "",
+              section: "Dropdown",
+              handler: () => {
+                window.location.href = "/award/";
               },
             },{id: "post-google-gemini-updates-flash-1-5-gemma-2-and-project-astra",
         
@@ -73,12 +73,7 @@ ninja.data = [{
             window.open("https://medium.com/@al-folio/displaying-external-posts-on-your-al-folio-blog-b60a1d241a0a?source=rss-17feae71c3c4------2", "_blank");
           
         },
-      },{id: "awards-2024",
-          title: '2024',
-          description: "Awards and honors received in 2024.",
-          section: "Awards",handler: () => {
-              window.location.href = "/award/2024/";
-            },},{id: "awards-2025",
+      },{id: "awards-2025",
           title: '2025',
           description: "Awards and honors received in 2025.",
           section: "Awards",handler: () => {
