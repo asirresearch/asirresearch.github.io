@@ -1,6 +1,6 @@
 ---
 layout: page
-title: award
+title: annual
 permalink: /award/
 description: awards and honors received by the ASIR Group.
 nav: false

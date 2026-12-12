@@ -9,6 +9,6 @@ children:
     permalink: /books/
   - title: people
     permalink: /people/
-  - title: award
+  - title: annual
     permalink: /award/
 ---
