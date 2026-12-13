@@ -154,6 +154,22 @@ ul.task-list input[type="checkbox"] {
     border-top: 3px solid #f29105;
   }
 
+  .about-team-grid > div:nth-child(1) .about-card {
+    border-top-color: #0076df;
+  }
+
+  .about-team-grid > div:nth-child(2) .about-card {
+    border-top-color: #00ab37;
+  }
+
+  .about-team-grid > div:nth-child(3) .about-card {
+    border-top-color: #efcc00;
+  }
+
+  .about-team-grid > div:nth-child(4) .about-card {
+    border-top-color: #b509ac;
+  }
+
   .about-card .card-body {
     padding: 1.25rem;
   }

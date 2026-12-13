@@ -126,7 +126,7 @@ latest_posts:
 
 <section class="about-section">
   <h2>Four Thematic Research Teams | 四个主题团队</h2>
-  <div class="row about-card-grid">
+  <div class="row about-card-grid about-team-grid">
     <div class="col-md-6 mb-3">
       <div class="card about-card">
         <div class="card-body">
