@@ -34,6 +34,13 @@ latest_posts:
   </p>
 </section>
 
+{% include figure.liquid
+  path="assets/img/ASIR-logo-colorful.png"
+  alt="ASIR logo | ASIR研究组标识"
+  class="img-fluid about-logo"
+  loading="lazy"
+%}
+
 <section class="about-section">
   <h2>Research Focus | 研究方向</h2>
   <p>We connect visual perception, robotics, and interdisciplinary applications.</p>

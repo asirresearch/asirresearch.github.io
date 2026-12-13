@@ -113,6 +113,17 @@ ul.task-list input[type="checkbox"] {
     line-height: 1.65;
   }
 
+  .about-logo {
+    background: #fff;
+    border-radius: 0.5rem;
+    box-sizing: border-box;
+    display: block;
+    margin: 1.25rem auto 2rem;
+    max-width: 820px;
+    padding: 0.75rem;
+    width: 100%;
+  }
+
   .about-translation {
     color: var(--global-text-color-light);
     font-size: 0.94rem;
