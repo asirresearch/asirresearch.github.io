@@ -73,14 +73,6 @@ latest_posts:
   </div>
 </section>
 
-{% include figure.liquid
-  path="assets/img/ASIR.png"
-  alt="ASIR group research outcomes overview | ASIR研究组成果说明图"
-  caption="ASIR Group Research Outcomes | ASIR研究组成果概览"
-  class="img-fluid rounded z-depth-1"
-  loading="lazy"
-%}
-
 <section class="about-section">
   <h2>Architecture of Group | 研究组框架</h2>
   <div class="table-responsive about-framework-wrap">
@@ -186,6 +178,13 @@ latest_posts:
     </div>
   </div>
 </section>
+
+{% include figure.liquid
+  path="assets/img/ASIR.png"
+  alt="ASIR group research outcomes overview | ASIR研究组成果说明图"
+  class="img-fluid rounded z-depth-1"
+  loading="lazy"
+%}
 
 <section class="about-section">
   <h2>Group Activities | 研究组活动</h2>
