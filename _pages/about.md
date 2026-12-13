@@ -7,9 +7,6 @@ profile:
   align: right
   image: group_ai.png
   image_circular: true # crops the image to make it circular
-  more_info: >
-    <p>No. 100 Lianhua Street, Hi-Tech Zone, Zhengzhou, China<br>
-    中国郑州市高新区莲花街 100 号</p>
 
 selected_papers: false # includes a list of papers marked as "selected={true}"
 social: false # includes social icons at the bottom of the page
