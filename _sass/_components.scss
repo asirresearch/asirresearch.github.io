@@ -86,10 +86,11 @@ ul.task-list input[type="checkbox"] {
 
   h2 {
     border-bottom: 1px solid var(--global-divider-color);
+    border-left: 4px solid var(--global-theme-color);
     font-size: 1.45rem;
     font-weight: 700;
     margin: 2.25rem 0 1rem;
-    padding-bottom: 0.5rem;
+    padding: 0 0 0.5rem 0.75rem;
   }
 
   h2:first-child {
@@ -117,18 +118,6 @@ ul.task-list input[type="checkbox"] {
     font-size: 0.94rem;
   }
 
-  .about-direction {
-    background: var(--global-card-bg-color);
-    border-left: 4px solid var(--global-theme-color);
-    clear: both;
-    margin: 1rem 0 1.5rem;
-    padding: 1.15rem 1.35rem;
-  }
-
-  .about-direction h3 {
-    font-size: 1.25rem;
-  }
-
   .about-eyebrow {
     color: var(--global-theme-color);
     font-size: 0.78rem;
@@ -149,6 +138,22 @@ ul.task-list input[type="checkbox"] {
     height: 100%;
   }
 
+  .about-card-grid > div:nth-child(4n + 1) .about-card {
+    border-top: 3px solid var(--global-theme-color);
+  }
+
+  .about-card-grid > div:nth-child(4n + 2) .about-card {
+    border-top: 3px solid #0076df;
+  }
+
+  .about-card-grid > div:nth-child(4n + 3) .about-card {
+    border-top: 3px solid #00ab37;
+  }
+
+  .about-card-grid > div:nth-child(4n) .about-card {
+    border-top: 3px solid #f29105;
+  }
+
   .about-card .card-body {
     padding: 1.25rem;
   }
@@ -161,6 +166,70 @@ ul.task-list input[type="checkbox"] {
     color: var(--global-text-color-light);
     font-size: 0.82em;
     font-weight: 600;
+  }
+
+  .about-framework-table {
+    border-top: 2px solid var(--global-theme-color);
+    margin-bottom: 1.5rem;
+
+    th,
+    td {
+      border-bottom: 1px solid var(--global-divider-color);
+      border-top: 0;
+      padding: 1rem 1.1rem;
+      vertical-align: middle;
+    }
+
+    th {
+      width: 34%;
+    }
+
+    tr:nth-child(odd) {
+      background: var(--global-code-bg-color);
+    }
+
+    p:last-child {
+      margin-bottom: 0;
+    }
+  }
+
+  .about-step {
+    color: var(--global-theme-color);
+    display: block;
+    font-size: 0.78rem;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    margin-bottom: 0.2rem;
+  }
+
+  .about-framework-name {
+    display: block;
+    font-size: 1.05rem;
+    font-weight: 700;
+    margin-bottom: 0.2rem;
+  }
+}
+
+@media (max-width: 575.98px) {
+  .about-content .about-framework-table {
+    display: block;
+
+    tbody,
+    tr,
+    th,
+    td {
+      display: block;
+      width: 100%;
+    }
+
+    th {
+      border-bottom: 0;
+      padding-bottom: 0.2rem;
+    }
+
+    td {
+      padding-top: 0.2rem;
+    }
   }
 }
 

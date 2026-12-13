@@ -75,38 +75,55 @@ latest_posts:
 
 <section class="about-section">
   <h2>Architecture of Group | 研究组框架</h2>
-  <div class="about-direction">
-    <p class="about-eyebrow">Core Research Direction | 核心研究方向</p>
-    <h3>Innovative Applications of Multidimensional Visual Perception</h3>
-    <p class="about-translation">
-      多维视觉感知在机器人与跨学科领域中的创新应用。
-    </p>
-  </div>
-  <div class="row about-card-grid">
-    <div class="col-md-6 mb-3">
-      <div class="card about-card">
-        <div class="card-body">
-          <p class="about-eyebrow">Two Outcome Drivers | 两项成果驱动</p>
-          <h3>Open-Source Projects and Scholarly Publications</h3>
-          <p class="about-translation">开源项目与学术论文。</p>
-        </div>
-      </div>
-    </div>
-    <div class="col-md-6 mb-3">
-      <div class="card about-card">
-        <div class="card-body">
-          <p class="about-eyebrow">Innovation Practice | 科创实践</p>
-          <h3>From Competitions to Innovative Products</h3>
-          <p>
-            Discipline-specific competitions → interdisciplinary competitions →
-            innovative product development.
-          </p>
-          <p class="about-translation">
-            学科竞赛 → 综合性跨学科竞赛 → 创新产品开发。
-          </p>
-        </div>
-      </div>
-    </div>
+  <div class="table-responsive about-framework-wrap">
+    <table class="table about-framework-table">
+      <caption class="sr-only">ASIR group architecture | ASIR 研究组框架</caption>
+      <tbody>
+        <tr>
+          <th scope="row">
+            <span class="about-step">01</span>
+            <span class="about-framework-name">Core Research Direction</span>
+            <span class="about-translation">核心研究方向</span>
+          </th>
+          <td>
+            <p>
+              Innovative applications of multidimensional visual perception in robotics
+              and interdisciplinary fields.
+            </p>
+            <p class="about-translation">
+              多维视觉感知在机器人与跨学科领域中的创新应用。
+            </p>
+          </td>
+        </tr>
+        <tr>
+          <th scope="row">
+            <span class="about-step">02</span>
+            <span class="about-framework-name">Two Outcome Drivers</span>
+            <span class="about-translation">两项成果驱动</span>
+          </th>
+          <td>
+            <p>Open-source projects and scholarly publications.</p>
+            <p class="about-translation">开源项目与学术论文。</p>
+          </td>
+        </tr>
+        <tr>
+          <th scope="row">
+            <span class="about-step">03</span>
+            <span class="about-framework-name">Innovation Practice</span>
+            <span class="about-translation">科创实践</span>
+          </th>
+          <td>
+            <p>
+              Discipline-specific competitions → interdisciplinary competitions →
+              innovative product development.
+            </p>
+            <p class="about-translation">
+              学科竞赛 → 综合性跨学科竞赛 → 创新产品开发。
+            </p>
+          </td>
+        </tr>
+      </tbody>
+    </table>
   </div>
 </section>
 
