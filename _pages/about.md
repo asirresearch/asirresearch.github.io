@@ -226,3 +226,9 @@ latest_posts:
   </div>
 </section>
 
+<section class="about-section">
+  <h2>Contact Us | 联系我们</h2>
+  <p>
+    <a href="mailto:asirresearch@outlook.com">asirresearch@outlook.com</a>
+  </p>
+</section>

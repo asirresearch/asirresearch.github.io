@@ -1,4 +1,4 @@
-# Zhang Shijie | 张世杰
+# Shijie Zhang | 张世杰
 
 Shijie Zhang is an associate professor and master's supervisor. Born in October 1984, he received his Ph.D. in Control Science and Engineering from Harbin Institute of Technology in April 2012. He is a member of the Chinese Association of Automation, a council member of the Henan Automation Society, and a Young Key Teacher of Henan University of Technology.
 

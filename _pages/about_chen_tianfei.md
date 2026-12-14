@@ -1,4 +1,4 @@
-# Chen Tianfei | 陈天飞
+# Tianfei Chen | 陈天飞
 
 Tianfei Chen is a professor and doctoral/master's supervisor at Henan University of Technology. He is also Academic Vice Dean of the School of Information Science and Engineering. Recognized as a Henan High-Level Talent (Class C) and a Central Plains Science and Technology Innovation Leading Young Talent, he has long focused on machine vision and visual measurement, as well as active visual sensor networks and control.
 
