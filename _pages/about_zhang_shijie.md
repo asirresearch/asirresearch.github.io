@@ -1,10 +1,8 @@
 # Zhang Shijie | 张世杰
 
-**研究组合作导师 · Research Collaborator**
-
 Shijie Zhang is an associate professor and master's supervisor. Born in October 1984, he received his Ph.D. in Control Science and Engineering from Harbin Institute of Technology in April 2012. He is a member of the Chinese Association of Automation, a council member of the Henan Automation Society, and a Young Key Teacher of Henan University of Technology.
 
-He has published more than 30 papers in international and domestic journals and conferences, including 16 indexed by SCI/EI. He received one Henan Science and Technology Progress Award, hosted one Henan Science and Technology Research Project, one key natural science project of the Henan Provincial Department of Education, one Zhengzhou Science and Technology Bureau project, and two Henan University of Technology science and technology innovation talent cultivation projects. He has also undertaken more than 10 horizontal projects and participated as a key researcher in three National Natural Science Foundation projects and three National 863 projects. He is the author of the textbook *Industrial Robot Control Technology*.
+He has published more than 30 papers in international and domestic journals and conferences, including 16 indexed by SCI/EI. He received one Henan Science and Technology Progress Award, hosted one Henan Science and Technology Research Project, one key natural science project of the Henan Provincial Department of Education, one Zhengzhou Science and Technology Bureau project, and two Henan University of Technology science and technology innovation talent cultivation projects. He has also undertaken more than 10 horizontal projects and participated as a key researcher in three National Natural Science Foundation projects and three National 863 projects. He is the author of the textbook _Industrial Robot Control Technology_.
 
 张世杰，男，副教授、硕士研究生导师，1984 年 10 月出生，2012 年 4 月毕业于哈尔滨工业大学控制科学与工程专业，获工学博士学位。
 
