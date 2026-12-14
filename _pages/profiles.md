@@ -22,4 +22,18 @@ profiles:
       <p>研究组合作导师 / Research Collaborator</p>
       <p>河南工业大学电气工程学院副教授、硕士生导师</p>
       <p>Henan University of Technology</p>
+  - align: left
+    image: zhang_shijie.png
+    content: about_zhang_shijie.md
+    more_info: >
+      <p>研究组合作导师 / Research Collaborator</p>
+      <p>副教授、硕士研究生导师</p>
+      <p>Associate Professor & Master Supervisor</p>
+  - align: right
+    image: chen_tianfei.jpg
+    content: about_chen_tianfei.md
+    more_info: >
+      <p>研究组合作导师 / Research Collaborator</p>
+      <p>教授、博士与硕士研究生导师</p>
+      <p>Professor & Doctoral/Master Supervisor</p>
 ---
