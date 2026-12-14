@@ -1,7 +1,5 @@
 # Xiang Wu | 吴翔
 
-**研究组负责人 · Lab Director**
-
 Xiang Wu is a lecturer / assistant professor at Henan University of Technology and the founder of the Advanced Sensing and Interaction Technology Research Group (ASIR).
 
 His research focuses on computer vision and robotics, including advanced manufacturing inspection, robot control and motion planning, multi-target detection, collaborative control, human-computer interaction, AI-assisted design, and interdisciplinary data analysis and creation.

@@ -1,7 +1,5 @@
 # Xiaoping Liu | 刘晓平
 
-**研究组合作导师 · Research Collaborator**
-
 Xiaoping Liu received his B.Sc. degree in automation from Northeastern University, China, in 1984, and his M.Sc. and Ph.D. degrees in Control Theory and Applications from the same university in 1987 and 1989, respectively. From 1989 to 2000, he worked in the Department of Automatic Control at Northeastern University.
 
 He joined Lakehead University in July 2001 as an Associate Professor in the Department of Electrical Engineering. He has held visiting appointments at Louisiana State University, the Institute of Information Theory and Automation of the Academy of Sciences of the Czech Republic, the Chinese University of Hong Kong, and the City University of Hong Kong.

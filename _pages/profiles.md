@@ -44,4 +44,11 @@ profiles:
       <p>研究组合作导师 / Research Collaborator</p>
       <p>河南工业大学电气工程学院副教授、硕士生导师</p>
       <p>Henan University of Technology</p>
+  - align: right
+    image: wang_jilong.png
+    content: about_wang_jilong.md
+    more_info: >
+      <p>讲师 / Lecturer</p>
+      <p>河南工业大学电气工程学院</p>
+      <p>School of Electrical Engineering, Henan University of Technology</p>
 ---

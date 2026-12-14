@@ -1,7 +1,5 @@
 # Zhang Hui | 张慧
 
-**研究组合作导师 · Research Collaborator**
-
 Hui Zhang received his Ph.D. degree in Engineering from Harbin Institute of Technology in 2021. He is an associate professor and master's supervisor in the School of Electrical Engineering at Henan University of Technology, deputy director of the Department of Robotics Engineering, a Young Key Teacher of the university, and a Science and Technology Vice Commissioner of Henan Province.
 
 His research covers motion planning for redundant manipulators under environmental constraints, bimanual coordinated motion planning, intelligent interaction for human-robot collaboration, intelligent detection of special aerospace components, and digital twin technology.
