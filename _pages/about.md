@@ -113,8 +113,8 @@ latest_posts:
         <tr>
           <th scope="row">
             <span class="about-step">03</span>
-            <span class="about-framework-name">Innovation Practice</span>
-            <span class="about-translation">科创实践</span>
+            <span class="about-framework-name">Three-Stage Innovation Practice</span>
+            <span class="about-translation">三阶段科创实践</span>
           </th>
           <td>
             <p>
