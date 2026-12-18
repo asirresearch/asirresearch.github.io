@@ -29,9 +29,15 @@ layout: page
                   <div class="people-team-card__members" tabindex="0">
                     <span class="people-team-card__members-label">现有成员 / Current Members</span>
                     <ul>
-                      {% for member_index in (1..6) %}
-                        <li>张三</li>
-                      {% endfor %}
+                      {% if team.members %}
+                        {% for member in team.members %}
+                          <li>{{ member }}</li>
+                        {% endfor %}
+                      {% else %}
+                        {% for member_index in (1..6) %}
+                          <li>张三 (Zhang San)</li>
+                        {% endfor %}
+                      {% endif %}
                     </ul>
                   </div>
                 </section>

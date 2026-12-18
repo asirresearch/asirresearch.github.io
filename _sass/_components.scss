@@ -108,10 +108,12 @@ ul.task-list input[type="checkbox"] {
   padding: 0.75rem 1rem;
 
   strong {
+    color: #fff;
     font-size: 1.05rem;
   }
 
   span {
+    color: #fff;
     font-size: 0.78rem;
   }
 }
@@ -132,6 +134,11 @@ ul.task-list input[type="checkbox"] {
   background: #9a7414;
 }
 
+.people-team-card--roman .people-team-card__label strong,
+.people-team-card--roman .people-team-card__label span {
+  color: #fff;
+}
+
 .people-team-card__body {
   padding: 1rem;
 }
@@ -139,6 +146,22 @@ ul.task-list input[type="checkbox"] {
 .people-team-card__title {
   font-size: 1.05rem;
   margin: 0 0 0.65rem;
+}
+
+.people-team-card--insxd .people-team-card__title {
+  color: #163b6a;
+}
+
+.people-team-card--envxd .people-team-card__title {
+  color: #1f6a45;
+}
+
+.people-team-card--erhug .people-team-card__title {
+  color: #70459b;
+}
+
+.people-team-card--roman .people-team-card__title {
+  color: #7a5a0a;
 }
 
 .people-team-card__body p {

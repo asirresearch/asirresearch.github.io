@@ -10,18 +10,48 @@ teams:
     full_name: Inspection in 2D/3D
     research: 基于二维与三维感知的视觉检测与质量评估。
     research_en: Visual inspection and quality assessment using 2D/3D perception.
+    members:
+      - 甘学睿 (Gan Xuerui)
+      - 王君 (Wang Jun)
+      - 杨睿 (Yang Rui)
+      - 董紫怡 (Dong Ziyi)
+      - 温芳亮 (Wen Fangliang)
+      - 曾盈盈 (Zeng Yingying)
   - name: ENVxD
     full_name: Environment Perception in 2D/3D/4D
     research: 面向二维、三维及四维时空域的环境理解与建模。
     research_en: Environmental understanding and modeling across 2D, 3D, and spatiotemporal 4D domains.
+    members:
+      - 刘莹莉 (Liu Yingli)
+      - 徐睿哲 (Xu Ruizhe)
+      - 杨甜蕊 (Yang Tianrui)
+      - 肖梦茹 (Xiao Mengru)
+      - 邱诗慧 (Qiu Shihui)
+      - 黄俊志 (Huang Junzhi)
+      - 汪寅 (Wang Yin)
   - name: ERHUG
     full_name: Embodied Robots and Human-Centric Gadgets
     research: 面向真实场景交互的具身智能与以人为本的机器人装置。
     research_en: Embodied intelligence and human-centered robotic devices for real-world interaction.
+    members:
+      - 任常嘉 (Ren Changjia)
+      - 孙若涵 (Sun Ruohan)
+      - 杜景磊 (Du Jinglei)
+      - 周洁 (Zhou Jie)
+      - 罗学进 (Luo Xuejin)
+      - 张家建 (Zhang Jiajian)
   - name: ROMAN
     full_name: Rolling Manipulator
     research: 具备滚动移动与灵巧交互能力的移动操作机器人系统。
     research_en: Mobile manipulation systems with rolling mobility and dexterous interaction.
+    members:
+      - 徐畅 (Xu Chang)
+      - 刘沛奇 (Liu Peiqi)
+      - 张朴泽 (Zhang Puze)
+      - 高博翰 (Gao Bohan)
+      - 李耀鸿 (Li Yaohong)
+      - 段凯 (Duan Kai)
+      - 董心悦 (Dong Xinyue)
 
 profiles:
   - align: left
