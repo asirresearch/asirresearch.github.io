@@ -13,6 +13,3 @@ He has published 44 academic papers, including 36 indexed by SCI/EI, and has led
 - 机器视觉与视觉测量
 - 主动视觉传感网络与控制
 - 视觉机器人应用技术
-
-- [个人主页](https://computer.haut.edu.cn/info/1040/25672.htm)
-- [邮箱](mailto:chentianfei@haut.edu.cn)

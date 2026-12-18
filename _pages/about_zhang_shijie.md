@@ -17,5 +17,3 @@ He has published more than 30 papers in international and domestic journals and 
 1. 复杂环境下移动机器人的自主导航和运动控制
 2. 基于视觉伺服的机器人控制技术
 3. 基于全驱系统与参数化设计方法的机器人控制技术
-
-- [邮箱](mailto:zhangshijie@haut.edu.cn)
