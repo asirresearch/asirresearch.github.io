@@ -2,7 +2,7 @@
 layout: profiles
 permalink: /people/
 title: people
-description: members of the lab or group
+description: The members and collaborators of our group
 nav: false
 
 profiles:

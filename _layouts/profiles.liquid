@@ -4,11 +4,15 @@ layout: page
 <div class="post">
   <article class="people-page">
     {% if page.profiles %}
-      {% assign profile_categories = '导师,学生' | split: ',' %}
+      {% assign profile_categories = '导师,组员' | split: ',' %}
       {% for category in profile_categories %}
         {% assign category_profiles = page.profiles | where: 'category', category %}
         <section class="people-group">
-          <h2 class="people-group__title">{{ category }}</h2>
+          {% if category == '导师' %}
+            <h2 class="people-group__title">导师 / Supervisors</h2>
+          {% elsif category == '组员' %}
+            <h2 class="people-group__title">组员 / Members</h2>
+          {% endif %}
           {% if category_profiles.size > 0 %}
             <div class="people-list">
               {% for profile in category_profiles %}
@@ -44,7 +48,7 @@ layout: page
               {% endfor %}
             </div>
           {% else %}
-            <p class="people-group__empty">暂无学生资料</p>
+            <p class="people-group__empty">暂无组员资料</p>
           {% endif %}
         </section>
       {% endfor %}
