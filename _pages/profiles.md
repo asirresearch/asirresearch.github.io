@@ -53,6 +53,28 @@ teams:
       - 段凯 (Duan Kai)
       - 董心悦 (Dong Xinyue)
 
+honorary_groups:
+  - year: "2025"
+    members:
+      - 张三 (Zhang San)
+      - 张三 (Zhang San)
+      - 张三 (Zhang San)
+  - year: "2024"
+    members:
+      - 张三 (Zhang San)
+      - 张三 (Zhang San)
+      - 张三 (Zhang San)
+  - year: "2023"
+    members:
+      - 张三 (Zhang San)
+      - 张三 (Zhang San)
+      - 张三 (Zhang San)
+  - year: "2022及以前"
+    members:
+      - 张三 (Zhang San)
+      - 张三 (Zhang San)
+      - 张三 (Zhang San)
+
 profiles:
   - align: left
     category: 导师

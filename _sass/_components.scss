@@ -76,6 +76,75 @@ ul.task-list input[type="checkbox"] {
   color: var(--global-text-color-light);
 }
 
+.people-honorary-list {
+  display: grid;
+  gap: 1.25rem;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 320px), 1fr));
+}
+
+.people-honorary-card {
+  background: var(--global-card-bg-color);
+  border: 1px solid var(--global-divider-color);
+  border-radius: 0.85rem;
+  overflow: hidden;
+  transition:
+    border-color 160ms ease,
+    box-shadow 160ms ease,
+    transform 160ms ease;
+
+  &:hover,
+  &:focus-within {
+    border-color: var(--global-theme-color);
+    box-shadow: 0 0.5rem 1.5rem rgba(0, 0, 0, 0.08);
+    transform: translateY(-2px);
+  }
+}
+
+.people-honorary-card__label {
+  align-items: center;
+  background: var(--global-theme-color);
+  color: var(--global-hover-text-color);
+  display: flex;
+  gap: 0.65rem;
+  justify-content: space-between;
+  padding: 0.75rem 1rem;
+
+  strong {
+    color: var(--global-hover-text-color);
+    font-size: 1.05rem;
+  }
+
+  span {
+    color: var(--global-hover-text-color);
+    font-size: 0.78rem;
+  }
+}
+
+.people-honorary-card__members {
+  padding: 1rem;
+
+  h3 {
+    font-size: 1rem;
+    margin: 0 0 0.65rem;
+  }
+
+  ul {
+    display: grid;
+    gap: 0.35rem;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+  }
+
+  li {
+    background: var(--global-code-bg-color);
+    border-radius: 999px;
+    font-size: 0.82rem;
+    padding: 0.25rem 0.55rem;
+    text-align: center;
+  }
+}
+
 .people-team-list {
   display: grid;
   gap: 1.25rem;

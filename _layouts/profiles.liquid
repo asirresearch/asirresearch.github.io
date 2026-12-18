@@ -4,7 +4,7 @@ layout: page
 <div class="post">
   <article class="people-page">
     {% if page.profiles %}
-      {% assign profile_categories = '导师,组员' | split: ',' %}
+      {% assign profile_categories = '导师,组员,荣誉组员' | split: ',' %}
       {% for category in profile_categories %}
         {% assign category_profiles = page.profiles | where: 'category', category %}
         <section class="people-group">
@@ -12,8 +12,29 @@ layout: page
             <h2 class="people-group__title">导师 / Supervisors</h2>
           {% elsif category == '组员' %}
             <h2 class="people-group__title">组员 / Current Members</h2>
+          {% elsif category == '荣誉组员' %}
+            <h2 class="people-group__title">荣誉组员 / Alumni</h2>
           {% endif %}
-          {% if category == '组员' and page.teams %}
+          {% if category == '荣誉组员' and page.honorary_groups %}
+            <div class="people-honorary-list">
+              {% for group in page.honorary_groups %}
+                <section class="people-honorary-card" tabindex="0">
+                  <div class="people-honorary-card__label">
+                    <strong>{{ group.year }}</strong>
+                    <span>优秀毕业组员 / Alumni</span>
+                  </div>
+                  <div class="people-honorary-card__members">
+                    <h3>荣誉组员 / Honorary Members</h3>
+                    <ul>
+                      {% for member in group.members %}
+                        <li>{{ member }}</li>
+                      {% endfor %}
+                    </ul>
+                  </div>
+                </section>
+              {% endfor %}
+            </div>
+          {% elsif category == '组员' and page.teams %}
             <div class="people-team-list">
               {% for team in page.teams %}
                 <section class="people-team-card people-team-card--{{ team.name | downcase }}">
