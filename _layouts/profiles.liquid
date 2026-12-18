@@ -11,9 +11,33 @@ layout: page
           {% if category == '导师' %}
             <h2 class="people-group__title">导师 / Supervisors</h2>
           {% elsif category == '组员' %}
-            <h2 class="people-group__title">组员 / Members</h2>
+            <h2 class="people-group__title">组员 / Current Members</h2>
           {% endif %}
-          {% if category_profiles.size > 0 %}
+          {% if category == '组员' and page.teams %}
+            <div class="people-team-list">
+              {% for team in page.teams %}
+                <section class="people-team-card people-team-card--{{ team.name | downcase }}">
+                  <div class="people-team-card__label">
+                    <strong>{{ team.name }}</strong>
+                    <span>{{ team.full_name }}</span>
+                  </div>
+                  <div class="people-team-card__body">
+                    <h3 class="people-team-card__title">{{ team.full_name }}</h3>
+                    <p>{{ team.research_en }}</p>
+                    <p class="people-team-card__translation">{{ team.research }}</p>
+                  </div>
+                  <div class="people-team-card__members" tabindex="0">
+                    <span class="people-team-card__members-label">现有成员 / Current Members</span>
+                    <ul>
+                      {% for member_index in (1..6) %}
+                        <li>张三</li>
+                      {% endfor %}
+                    </ul>
+                  </div>
+                </section>
+              {% endfor %}
+            </div>
+          {% elsif category_profiles.size > 0 %}
             <div class="people-list">
               {% for profile in category_profiles %}
                 <section class="people-card">
@@ -29,14 +53,19 @@ layout: page
                     {% if profile.more_info %}
                       <div class="people-card__meta">{{ profile.more_info }}</div>
                     {% endif %}
+                    {% if profile.email or profile.homepage %}
+                      <div class="people-card__links" aria-label="Contact and homepage">
+                        {% if profile.email %}
+                          <a href="mailto:{{ profile.email }}">Email: {{ profile.email }}</a>
+                        {% endif %}
+                        {% if profile.homepage %}
+                          <a href="{{ profile.homepage }}" target="_blank" rel="noopener noreferrer">Homepage</a>
+                        {% endif %}
+                      </div>
+                    {% endif %}
                     {% if profile.content %}
                       <div class="people-card__introduction">
-                        <span
-                          class="people-card__introduce"
-                          tabindex="0"
-                          aria-describedby="people-intro-{{ profile.content | slugify }}"
-                          >Introduce</span
-                        >
+                        <h4 class="people-card__introduce">简介 / Introduction</h4>
                         <div class="people-card__intro" id="people-intro-{{ profile.content | slugify }}">
                           {% capture profile_content %}{% include_relative {{ profile.content }} %}{% endcapture %}
                           {{ profile_content | markdownify }}
