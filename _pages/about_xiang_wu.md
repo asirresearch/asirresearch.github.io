@@ -8,6 +8,4 @@ His research focuses on computer vision and robotics, including advanced manufac
 
 近年来主持或参与国家自然科学基金、省级自然科学基金及科技厅重点研发项目等十余项，获授权发明、实用新型专利及软件著作权二十余项，取得多项国内首创性和先进性鉴定成果，获河南省科学技术进步奖，并发表 SCI/EI 收录论文四十余篇。
 
-- [个人主页](https://xiangwu.github.io/)
-- [邮箱](mailto:xiangw@haut.edu.cn)
 - [ORCID](https://orcid.org/0000-0003-4280-5280)

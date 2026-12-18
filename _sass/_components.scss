@@ -290,18 +290,49 @@ ul.task-list input[type="checkbox"] {
 
 .people-card__introduce {
   color: var(--global-theme-color);
+  cursor: help;
+  display: inline-block;
   font-size: 0.9rem;
   font-weight: 600;
-  margin: 0 0 0.5rem;
+  text-decoration: underline;
+  text-underline-offset: 0.15em;
+
+  &:focus-visible {
+    outline: 2px solid var(--global-theme-color);
+    outline-offset: 2px;
+  }
 }
 
 .people-card__intro {
+  background: var(--global-card-bg-color);
+  border: 1px dashed var(--global-divider-color);
+  border-radius: 0.5rem;
   font-size: 0.875rem;
   line-height: 1.55;
+  max-height: 0;
+  margin-top: 0;
+  opacity: 0;
+  overflow: hidden;
+  padding: 0 0.75rem;
+  transition:
+    max-height 160ms ease,
+    opacity 160ms ease,
+    padding 160ms ease;
+  visibility: hidden;
 
   > :last-child {
     margin-bottom: 0;
   }
+}
+
+.people-card__introduction:hover .people-card__intro,
+.people-card__introduction:focus-within .people-card__intro {
+  max-height: min(60vh, 30rem);
+  margin-top: 0.5rem;
+  opacity: 1;
+  overflow: auto;
+  padding: 0.75rem;
+  visibility: visible;
 }
 
 .people-card__intro h1 {

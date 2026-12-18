@@ -65,7 +65,12 @@ layout: page
                     {% endif %}
                     {% if profile.content %}
                       <div class="people-card__introduction">
-                        <h4 class="people-card__introduce">简介 / Introduction</h4>
+                        <span
+                          class="people-card__introduce"
+                          tabindex="0"
+                          aria-describedby="people-intro-{{ profile.content | slugify }}"
+                          >简介 / Introduction</span
+                        >
                         <div class="people-card__intro" id="people-intro-{{ profile.content | slugify }}">
                           {% capture profile_content %}{% include_relative {{ profile.content }} %}{% endcapture %}
                           {{ profile_content | markdownify }}
