@@ -4,32 +4,50 @@ layout: page
 <div class="post">
   <article class="people-page">
     {% if page.profiles %}
-      <div class="people-list">
-        {% for profile in page.profiles %}
-          <section class="people-card{% unless profile.image %} people-card--text-only{% endunless %}">
-            {% if profile.image %}
-              {% assign profile_image_path = profile.image | prepend: 'assets/img/' %}
-              {% capture sizes %}(min-width: {{ site.max_width }}) 220px, (min-width: 576px) 28vw, 90vw{% endcapture %}
-              <div class="people-card__portrait">
-                {% include figure.liquid loading="lazy" path=profile_image_path class="people-card__image" sizes=sizes alt=profile.image %}
-              </div>
-            {% endif %}
-            <div class="people-card__body">
-              {% if profile.more_info %}
-                <div class="people-card__meta">{{ profile.more_info }}</div>
-              {% endif %}
-              <div class="people-card__content">
-                {% if profile.content %}
-                  {% capture profile_content %}{% include_relative {{ profile.content }} %}{% endcapture %}
-                  {{ profile_content | markdownify }}
-                {% else %}
-                  {{ content }}
-                {% endif %}
-              </div>
+      {% assign profile_categories = '导师,学生' | split: ',' %}
+      {% for category in profile_categories %}
+        {% assign category_profiles = page.profiles | where: 'category', category %}
+        <section class="people-group">
+          <h2 class="people-group__title">{{ category }}</h2>
+          {% if category_profiles.size > 0 %}
+            <div class="people-list">
+              {% for profile in category_profiles %}
+                <section class="people-card">
+                  {% if profile.image %}
+                    {% assign profile_image_path = profile.image | prepend: 'assets/img/' %}
+                    {% capture sizes %}(min-width: {{ site.max_width }}) 220px, (min-width: 576px) 28vw, 90vw{% endcapture %}
+                    <div class="people-card__portrait">
+                      {% include figure.liquid loading="lazy" path=profile_image_path class="people-card__image" sizes=sizes alt=profile.name %}
+                    </div>
+                  {% endif %}
+                  <div class="people-card__body">
+                    <h3 class="people-card__name">{{ profile.name }}</h3>
+                    {% if profile.more_info %}
+                      <div class="people-card__meta">{{ profile.more_info }}</div>
+                    {% endif %}
+                    {% if profile.content %}
+                      <div class="people-card__introduction">
+                        <span
+                          class="people-card__introduce"
+                          tabindex="0"
+                          aria-describedby="people-intro-{{ profile.content | slugify }}"
+                          >Introduce</span
+                        >
+                        <div class="people-card__intro" id="people-intro-{{ profile.content | slugify }}">
+                          {% capture profile_content %}{% include_relative {{ profile.content }} %}{% endcapture %}
+                          {{ profile_content | markdownify }}
+                        </div>
+                      </div>
+                    {% endif %}
+                  </div>
+                </section>
+              {% endfor %}
             </div>
-          </section>
-        {% endfor %}
-      </div>
+          {% else %}
+            <p class="people-group__empty">暂无学生资料</p>
+          {% endif %}
+        </section>
+      {% endfor %}
     {% endif %}
   </article>
 </div>
