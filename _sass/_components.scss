@@ -245,12 +245,7 @@ ul.task-list input[type="checkbox"] {
 
 .people-team-card__members {
   border-top: 1px solid var(--global-divider-color);
-  outline: none;
   padding: 0.75rem 1rem;
-
-  &:focus-visible {
-    box-shadow: inset 0 0 0 2px var(--global-theme-color);
-  }
 
   ul {
     display: grid;
@@ -258,13 +253,7 @@ ul.task-list input[type="checkbox"] {
     grid-template-columns: repeat(2, minmax(0, 1fr));
     list-style: none;
     margin: 0.5rem 0 0;
-    max-height: 0;
-    overflow: hidden;
     padding: 0;
-    opacity: 0;
-    transition:
-      max-height 160ms ease,
-      opacity 160ms ease;
   }
 
   li {
@@ -274,17 +263,10 @@ ul.task-list input[type="checkbox"] {
     padding: 0.25rem 0.55rem;
     text-align: center;
   }
-
-  &:hover ul,
-  &:focus ul {
-    max-height: 12rem;
-    opacity: 1;
-  }
 }
 
 .people-team-card__members-label {
   color: var(--global-theme-color);
-  cursor: pointer;
   font-size: 0.875rem;
   font-weight: 700;
 }

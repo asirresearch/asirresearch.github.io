@@ -12,7 +12,7 @@ teams:
     research_en: Visual inspection and quality assessment using 2D/3D perception.
     members:
       - 甘学睿 (Gan Xuerui)
-      - 王君 (Wang Jun)
+      - "[组长] 王君 (Wang Jun)"
       - 杨睿 (Yang Rui)
       - 董紫怡 (Dong Ziyi)
       - 温芳亮 (Wen Fangliang)
@@ -22,21 +22,22 @@ teams:
     research: 面向二维、三维及四维时空域的环境理解与建模。
     research_en: Environmental understanding and modeling across 2D, 3D, and spatiotemporal 4D domains.
     members:
-      - 刘莹莉 (Liu Yingli)
+      - "[组长] 刘莹莉 (Liu Yingli)"
       - 徐睿哲 (Xu Ruizhe)
-      - 杨甜蕊 (Yang Tianrui)
+      - "[组长] 杨甜蕊 (Yang Tianrui)"
       - 肖梦茹 (Xiao Mengru)
       - 邱诗慧 (Qiu Shihui)
       - 黄俊志 (Huang Junzhi)
-      - 汪寅 (Wang Yin)
+      - "[组长] 汪寅 (Wang Yin)"
+      - 张思炎
   - name: ERHUG
     full_name: Embodied Robots and Human-Centric Gadgets
     research: 面向真实场景交互的具身智能与以人为本的机器人装置。
     research_en: Embodied intelligence and human-centered robotic devices for real-world interaction.
     members:
-      - 任常嘉 (Ren Changjia)
+      - "[组长] 任常嘉 (Ren Changjia)"
       - 孙若涵 (Sun Ruohan)
-      - 杜景磊 (Du Jinglei)
+      - "[组长] 杜景磊 (Du Jinglei)"
       - 周洁 (Zhou Jie)
       - 罗学进 (Luo Xuejin)
       - 张家建 (Zhang Jiajian)
@@ -45,12 +46,12 @@ teams:
     research: 具备滚动移动与灵巧交互能力的移动操作机器人系统。
     research_en: Mobile manipulation systems with rolling mobility and dexterous interaction.
     members:
-      - 徐畅 (Xu Chang)
+      - "[组长] 徐畅 (Xu Chang)"
       - 刘沛奇 (Liu Peiqi)
       - 张朴泽 (Zhang Puze)
       - 高博翰 (Gao Bohan)
       - 李耀鸿 (Li Yaohong)
-      - 段凯 (Duan Kai)
+      - "[组长] 段凯 (Duan Kai)"
       - 董心悦 (Dong Xinyue)
 
 honorary_groups:
