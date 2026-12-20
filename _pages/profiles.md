@@ -55,22 +55,25 @@ teams:
       - 董心悦 (Dong Xinyue)
 
 honorary_groups:
+  - year: "2026"
+    members:
+      - 王俊超 (Wang Junchao)
+      - 唐明旗 (Tang Mingqi)
+      - 邓海英 (Deng Haiying)
+      - 郑宇欣 (Zheng Yuxin)
+      - 刘梦露 (Liu Menglu)
   - year: "2025"
     members:
-      - 张三 (Zhang San)
-      - 张三 (Zhang San)
-      - 张三 (Zhang San)
+      - 马元豪 (Ma Yuanhao)
+      - 王乃灿 (Wang Naican)
+      - 黄启铭 (Huang Qiming)
+      - 张延超 (Zhang Yanchao)
   - year: "2024"
     members:
       - 张三 (Zhang San)
       - 张三 (Zhang San)
       - 张三 (Zhang San)
-  - year: "2023"
-    members:
-      - 张三 (Zhang San)
-      - 张三 (Zhang San)
-      - 张三 (Zhang San)
-  - year: "2022及以前"
+  - year: "2023及以前"
     members:
       - 张三 (Zhang San)
       - 张三 (Zhang San)
