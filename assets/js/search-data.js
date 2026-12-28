@@ -96,7 +96,32 @@ ninja.data = [{
             },},{id: "news-this-is-the-first-anouncement-with-asir-official-website-sparkle-smile",
           title: 'This is the first anouncement with ASIR official Website! :sparkle:  :smile:',
           description: "",
-          section: "News",},{id: "projects-therm3d",
+          section: "News",},{id: "projects-aportrait-editable-3d-portraits",
+          title: 'APORTRAIT — Editable 3D Portraits',
+          description: "Turn a portrait capture into an editable 3D character for virtual studios.",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/aportrait/";
+            },},{id: "projects-e3d-multimodal-3d-environmental-sensing",
+          title: 'E3D — Multimodal 3D Environmental Sensing',
+          description: "Combine quadruped surveys and handheld scans to map obstructed outdoor spaces.",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/e3d/";
+            },},{id: "projects-grasper-greenhouse-grape-harvesting-robot",
+          title: 'GRASPER — Greenhouse Grape Harvesting Robot',
+          description: "Coordinate mobile-base positioning and robotic grasping for greenhouse grape harvesting.",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/grasper/";
+            },},{id: "projects-ins2d-2d-visual-line-spacing-inspection",
+          title: 'INS2D — 2D Visual Line-Spacing Inspection',
+          description: "A C++, Qt and OpenCV module for repeatable image-based line-spacing inspection.",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/ins2d/";
+            },},{id: "projects-roman-edu-modular-autonomous-mobile-robot",
+          title: 'ROMAN-EDU — Modular Autonomous Mobile Robot',
+          description: "A modular robot and simulation platform for hands-on robotics and automation education.",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/roman-edu/";
+            },},{id: "projects-therm3d",
           title: 'Therm3D',
           description: "A Therm3D project",
           section: "Projects",handler: () => {
