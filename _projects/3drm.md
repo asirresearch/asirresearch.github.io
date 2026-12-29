@@ -44,8 +44,8 @@ The team reports **87.5%** surface coverage in the first 12 hardware frames on t
 
 ## 团队 / Team
 
-河南工业大学电气工程学院具身机械臂研究组。吴翔指导研究方向；杜景磊负责现阶段算法复现与实机迁移核验；张家建负责前期视角规划、仿真搭建和真机联调。
+项目成员：张家建、杜景磊、罗学进。
 
-Embodied Robotic Arm Research Group, School of Electrical Engineering, Henan University of Technology. Wu Xiang advises the research; current lead Du Jinglei verifies the implementation and hardware transfer; former lead Zhang Jiajian developed the view-planning approach and integrated the simulation and physical robot.
+Team members: Zhang Jiajian, Du Jinglei and Luo Xuejin.
 
 </div>
