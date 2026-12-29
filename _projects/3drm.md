@@ -4,7 +4,7 @@ title: 3DRM — Active View Planning and Full-Surface 3D Reconstruction
 description: A tabletop robot arm plans camera views and reorients objects to reconstruct hidden surfaces.
 img: assets/img/projects/3drm/system.png
 importance: 1
-category: 3DRM
+category: ERHUG
 project_showcase: true
 ---
 
