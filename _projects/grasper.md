@@ -4,7 +4,7 @@ title: GRASPER — Greenhouse Grape Harvesting Robot
 description: Coordinate mobile-base positioning and robotic grasping for greenhouse grape harvesting.
 img: assets/img/projects/grasper/mobile-robot.jpg
 importance: 1
-category: GRASPER
+category: ROMAN
 project_showcase: true
 ---
 
