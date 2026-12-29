@@ -96,14 +96,19 @@ ninja.data = [{
             },},{id: "news-this-is-the-first-anouncement-with-asir-official-website-sparkle-smile",
           title: 'This is the first anouncement with ASIR official Website! :sparkle:  :smile:',
           description: "",
-          section: "News",},{id: "projects-aportrait-editable-3d-portraits",
+          section: "News",},{id: "projects-3drm-active-view-planning-and-full-surface-3d-reconstruction",
+          title: '3DRM — Active View Planning and Full-Surface 3D Reconstruction',
+          description: "A tabletop robot arm plans camera views and reorients objects to reconstruct hidden surfaces.",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/3drm/";
+            },},{id: "projects-aportrait-editable-3d-portraits",
           title: 'APORTRAIT — Editable 3D Portraits',
           description: "Turn a portrait capture into an editable 3D character for virtual studios.",
           section: "Projects",handler: () => {
               window.location.href = "/projects/aportrait/";
             },},{id: "projects-e3d-multimodal-3d-environmental-sensing",
           title: 'E3D — Multimodal 3D Environmental Sensing',
-          description: "Combine quadruped surveys and handheld scans to map obstructed outdoor spaces.",
+          description: "Survey urban spaces with a quadruped and handheld scanner, linking 3D maps with environmental data.",
           section: "Projects",handler: () => {
               window.location.href = "/projects/e3d/";
             },},{id: "projects-grasper-greenhouse-grape-harvesting-robot",
@@ -116,14 +121,19 @@ ninja.data = [{
           description: "A C++, Qt and OpenCV module for repeatable image-based line-spacing inspection.",
           section: "Projects",handler: () => {
               window.location.href = "/projects/ins2d/";
+            },},{id: "projects-insxd-linescanner-3d-line-laser-scanning",
+          title: 'INSxD·LineScanner — 3D Line-Laser Scanning',
+          description: "Reconstruct small-part profiles with calibrated laser triangulation and a rotating turntable.",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/ins3d-linescanner/";
             },},{id: "projects-roman-edu-modular-autonomous-mobile-robot",
           title: 'ROMAN-EDU — Modular Autonomous Mobile Robot',
           description: "A modular robot and simulation platform for hands-on robotics and automation education.",
           section: "Projects",handler: () => {
               window.location.href = "/projects/roman-edu/";
-            },},{id: "projects-therm3d",
-          title: 'Therm3D',
-          description: "A Therm3D project",
+            },},{id: "projects-therm3d-3d-thermal-inspection-of-power-equipment",
+          title: 'Therm3D — 3D Thermal Inspection of Power Equipment',
+          description: "Align visible, infrared and LiDAR data to inspect heat patterns on individual power assets.",
           section: "Projects",handler: () => {
               window.location.href = "/projects/therm3d/";
             },},{
