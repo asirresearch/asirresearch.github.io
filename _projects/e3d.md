@@ -1,7 +1,7 @@
 ---
 layout: page
 title: E3D — Multimodal 3D Environmental Sensing
-description: Combine quadruped surveys and handheld scans to map obstructed outdoor spaces.
+description: Survey urban spaces with a quadruped and handheld scanner, linking 3D maps with environmental data.
 img: assets/img/projects/e3d/d1-edu.webp
 importance: 1
 category: ENVxD
@@ -13,33 +13,42 @@ project_showcase: true
 <div class="project-hero">
 <div>
 <p class="project-eyebrow">E3D · Field robotics</p>
-<p class="project-intro-zh">四足机器人沿路线连续巡检，手持扫描仪补扫遮挡区域，再利用重叠表面将两次扫描对齐。</p>
-<p class="project-intro-en">A quadruped surveys the route while a handheld scanner fills occluded areas. Shared surfaces help align the scans.</p>
+<p class="project-intro-zh">E3D 探索由四足机器人重复巡检、手持扫描仪局部复测的协同建图方式，将点云、影像、绿视率与环境读数关联到路线位置。证据不足时保留旧图并标记疑点，待复测后再判断是否更新。</p>
+<p class="project-intro-en">E3D explores collaborative mapping with repeat quadruped surveys and targeted handheld scans. Point clouds, images, vegetation and environmental readings are linked to route locations; uncertain changes are flagged for review rather than immediately applied.</p>
 </div>
 <figure class="project-hero__image">
-<img src="{{ '/assets/img/projects/e3d/d1-edu.webp' | relative_url }}" alt="搭载传感器的 D1 EDU 四足机器人 / D1 EDU quadruped carrying its sensors" loading="eager">
+<img src="{{ '/assets/img/projects/e3d/d1-edu.webp' | relative_url }}" alt="搭载感知设备的 D1 EDU 四足机器人 / D1 EDU quadruped carrying sensing equipment" loading="eager">
 </figure>
 </div>
 
 ## 项目工作 / Project work
 
 <ul class="project-facts">
-<li><strong>移动巡检 / Mobile survey</strong><br>已在智元 D1 EDU 上搭建传感器平台并开展联合采集与定位建图实验。Livox MID-360S 提供点云和惯性数据，Orbbec Gemini 336L 采集彩色与深度图像，RTK 提供室外定位参考；Jetson Orin Nano 运行 ROS 2 与 FAST-LIO2。 / A D1 EDU sensor rig supports joint capture, localisation and mapping trials using Livox MID-360S, Orbbec Gemini 336L, RTK, ROS 2 and FAST-LIO2.</li>
-<li><strong>环境数据 / Environmental data</strong><br>设计将温湿度、颗粒物读数按时间戳关联到路线，并由 MQTT 传送至监控端。 / The design associates temperature, humidity and particle readings with the route by timestamp and sends them to a dashboard over MQTT.</li>
-<li><strong>手持补扫 / Handheld scanning</strong><br>已选定 RoboSense Airy 激光雷达和全局快门相机；双目采集、离线轨迹估计、点云拼接与着色仍属计划工作。 / A RoboSense Airy LiDAR and global-shutter cameras have been selected. Stereo capture, trajectory estimation and point-cloud processing remain planned.</li>
+<li><strong>机载感知与巡检 / Onboard sensing and surveys</strong><br>D1 EDU 搭载 Jetson Orin Nano Super、Livox MID-360S 激光雷达和 Gemini 336L 深度相机。FAST-LIO2 使用激光与惯性数据估计轨迹；机载控制台用于导航、急停和采集，Web 平台用于管理任务及查询记录。 / The D1 EDU carries a Jetson Orin Nano Super, Livox MID-360S LiDAR and Gemini 336L depth camera. FAST-LIO2 estimates trajectories from LiDAR and inertial data. An onboard console handles navigation, emergency stops and capture; a web platform manages tasks and records.</li>
+<li><strong>导航与先验地图 / Navigation and prior maps</strong><br>已在实机开展 Nav2 二维导航和 CMU 三维导航测试，并验证载入既有地图后的定位。针对密集障碍的近期修改只在隔离运动输出的条件下联调，仍需实走复测；从手持端制作的地图出发完成巡检也有待验证。 / Nav2 2D and CMU 3D navigation have been tested on the robot, as has localisation against a prior map. Recent dense-obstacle changes were integrated with motion disabled and still need a walking trial. Surveys using a map made by the handheld unit also remain to be tested.</li>
+<li><strong>环境数据与位置关联 / Geotagged environmental data</strong><br>任务记录支持按位置回查和导出。环境读数与定位按时间匹配，允许的最大时间差为 10 秒。 / Survey records can be queried by location and exported. Environmental readings are matched to position with a maximum time difference of 10 seconds.</li>
+<li><strong>手持扫描与地图更新 / Handheld scanning and map updates</strong><br>手持方案选用 RoboSense AIRY 激光雷达和双全局快门相机；目前已完成雷达单机连接与点云查看。同步采集、离线彩色重建和机器人复用手持地图仍是后续工作。 / The handheld design pairs a RoboSense AIRY LiDAR with two global-shutter cameras. The standalone LiDAR has been connected and its point cloud inspected. Synchronized capture, offline colour reconstruction and reuse of the handheld map by the robot remain future work.</li>
 </ul>
 
 <div class="project-gallery">
-<figure><img src="{{ '/assets/img/projects/e3d/inspection-system.webp' | relative_url }}" alt="巡检监控系统结构 / Inspection and monitoring system overview" loading="lazy"><figcaption>环境感知与监控系统 / Sensing and monitoring system</figcaption></figure>
-<figure><img src="{{ '/assets/img/projects/e3d/scanner-hardware.png' | relative_url }}" alt="手持扫描仪拟用硬件 / Proposed handheld scanner hardware" loading="lazy"><figcaption>手持补扫方案的相机与雷达 / Camera and LiDAR for handheld scans</figcaption></figure>
+<figure><img src="{{ '/assets/img/projects/e3d/architecture.png' | relative_url }}" alt="四足巡检、手持补扫与地图协同更新架构 / Architecture for quadruped surveys, handheld scans and map updates" loading="lazy"><figcaption>四足巡检与手持复测方案 / Quadruped surveys and handheld rechecks</figcaption></figure>
+<figure><img src="{{ '/assets/img/projects/e3d/field.png' | relative_url }}" alt="操作员在道路上遥控四足机器人进行现场测试 / Operator remotely guiding the quadruped during a field test" loading="lazy"><figcaption>现场移动与采集测试 / Field mobility and data-capture test</figcaption></figure>
+<figure><img src="{{ '/assets/img/projects/e3d/q1-route.png' | relative_url }}" alt="q1 巡测任务历史路线与定位点 / Recorded route and position count for survey task q1" loading="lazy"><figcaption>q1 任务记录路线；记录距离不代表自主行走里程 / Recorded q1 route; the distance does not establish autonomous travel</figcaption></figure>
+<figure><img src="{{ '/assets/img/projects/e3d/gvi-summary.png' | relative_url }}" alt="巡测任务绿视率读数摘要 / Green View Index summary for a survey task" loading="lazy"><figcaption>任务中的绿视率读数摘要 / Green View Index readings from a survey task</figcaption></figure>
 </div>
+
+## 一次巡测记录 / A recorded survey
+
+2026 年 10 月 11 日的 q1 任务在 10 分 19 秒内记录了 619 个定位点，轨迹约 436 米。该距离描述巡测记录范围，不能据此推断机器人自主行走的里程。该任务匹配到 615 个绿视率样本，平均值为 19.57%；另有 234 个温度、湿度和 PM10 样本。样本统计描述这次记录，不代表其他地点或时段的环境水平。
+
+On 11 October 2026, task q1 logged 619 positions over 10 minutes 19 seconds along a route of about 436 m. This describes the recorded survey, not autonomous distance travelled. The task matched 615 Green View Index samples, averaging 19.57%, and 234 samples each for temperature, humidity and PM10. These figures describe this recording only.
 
 ## 后续验证 / Next steps
 
-自主巡检与避障正在开发中；后续验证将覆盖航点到达、绕障、通道封堵停车及数据完整性。
+团队计划用稳定墙角或立柱对齐重复扫描，并保留独立表面检查配准误差。自主巡检、避障和手持地图复用也需进一步实机验证。只有确认目标区域存在持续变化后，才将复测结果用于地图更新。
 
-Autonomous inspection and obstacle avoidance are under development. Planned validation covers waypoint arrival, obstacle bypass, stopping at blocked passages and data integrity.
+The team plans to align repeat scans against stable corners or columns and use separate surfaces to check registration error. Autonomous surveys, obstacle avoidance and reuse of handheld maps still require hardware validation. Map updates are intended only after a persistent local change is confirmed by repeat observations.
 
-<p class="project-team"><strong>团队 / Team:</strong> 刘莹莉、肖梦茹、黄俊志、张思焱、周进翔、董庆国、梁珍妮、邢诏怡、孙雅。 / Liu Yingli, Xiao Mengru, Huang Junzhi, Zhang Siyan, Zhou Jinxiang, Dong Qingguo, Liang Zhenni, Xing Zhaoyi and Sun Ya.</p>
+<p class="project-team"><strong>团队 / Team:</strong> 汪寅、黄俊志、张思焱、周进翔；原项目名单还包括刘莹莉、肖梦茹、董庆国、梁珍妮、邢诏怡、孙雅。 / Wang Yin, Huang Junzhi, Zhang Siyan and Zhou Jinxiang; the original roster also lists Liu Yingli, Xiao Mengru, Dong Qingguo, Liang Zhenni, Xing Zhaoyi and Sun Ya.</p>
 
 </div>
