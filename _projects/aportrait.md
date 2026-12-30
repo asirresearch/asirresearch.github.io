@@ -21,6 +21,13 @@ project_showcase: true
 </figure>
 </div>
 
+<section class="project-video" aria-labelledby="project-video-title">
+<h2 id="project-video-title">视频演示 / Video demonstration</h2>
+<div class="project-video__frame">
+<iframe src="https://player.bilibili.com/player.html?bvid=BV1xA26zxE9N&page=1" title="APORTRAIT project demonstration on Bilibili" loading="lazy" allowfullscreen></iframe>
+</div>
+</section>
+
 ## 项目工作 / Project work
 
 <ul class="project-facts">
