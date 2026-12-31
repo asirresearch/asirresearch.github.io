@@ -21,18 +21,6 @@ project_showcase: true
 </figure>
 </div>
 
-<section class="project-video" aria-labelledby="project-video-title">
-<h2 id="project-video-title">实机演示 / Hardware demonstration</h2>
-<div class="project-video__frame">
-<video controls preload="metadata" poster="{{ '/assets/img/projects/smt-reel-picking/reel-pick.jpg' | relative_url }}">
-<source src="{{ '/assets/video/projects/smt-reel-picking/reel-stacking.mp4' | relative_url }}" type="video/mp4">
-<track kind="captions" src="{{ '/assets/video/projects/smt-reel-picking/reel-stacking.zh-en.vtt' | relative_url }}" srclang="zh" label="中文与 English">
-您的浏览器不支持 HTML 视频。 / Your browser does not support HTML video.
-</video>
-</div>
-<p>四盘连续抓取并叠放，用时 151.4 秒。演示为无声原速视频，包含每次重新观察前的等待。<a href="{{ '/assets/video/projects/smt-reel-picking/reel-stacking.zh-en.vtt' | relative_url }}">字幕文件 / Captions (WebVTT)</a></p>
-</section>
-
 <section class="project-video" aria-labelledby="project-bilibili-title">
 <h2 id="project-bilibili-title">Bilibili 演示 / Bilibili demonstration</h2>
 <div class="project-video__frame">
