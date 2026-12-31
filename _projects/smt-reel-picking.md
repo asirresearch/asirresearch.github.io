@@ -33,6 +33,13 @@ project_showcase: true
 <p>四盘连续抓取并叠放，用时 151.4 秒。演示为无声原速视频，包含每次重新观察前的等待。<a href="{{ '/assets/video/projects/smt-reel-picking/reel-stacking.zh-en.vtt' | relative_url }}">字幕文件 / Captions (WebVTT)</a></p>
 </section>
 
+<section class="project-video" aria-labelledby="project-bilibili-title">
+<h2 id="project-bilibili-title">Bilibili 演示 / Bilibili demonstration</h2>
+<div class="project-video__frame">
+<iframe src="https://player.bilibili.com/player.html?bvid=BV1tL2UzJEHX&amp;page=1" title="SMT reel-picking robotic arm demonstration on Bilibili" loading="lazy" allowfullscreen></iframe>
+</div>
+</section>
+
 ## 项目工作 / Project work
 
 <ul class="project-facts">
@@ -65,8 +72,8 @@ In six faster runs with 25–35 mm gaps, the arm picked and stacked all 24 reels
 
 ## 团队 / Team
 
-河南工业大学电气工程学院具身机械臂研究组。吴翔指导研究方向并审核实验方案与论文；杜景磊（控制科学与工程硕士研究生）负责硬件集成、手眼标定、视觉算法、防碰规划、码垛控制、安全监测、实验评测和论文撰写。
+河南工业大学电气工程学院具身机械臂研究组。杜景磊（控制科学与工程硕士研究生）负责硬件集成、手眼标定、视觉算法、防碰规划、码垛控制、安全监测、实验评测和论文撰写；王君为项目参与者。
 
-Embodied Robotic Arm Research Group, School of Electrical Engineering, Henan University of Technology. Wu Xiang advised the research and reviewed the experimental design and manuscript. Project lead Du Jinglei, a master's student in Control Science and Engineering, handled hardware integration, wrist-camera calibration, perception, collision avoidance, stacking control, safety monitoring, evaluation and manuscript preparation.
+Embodied Robotic Arm Research Group, School of Electrical Engineering, Henan University of Technology. Project lead Du Jinglei, a master's student in Control Science and Engineering, handled hardware integration, wrist-camera calibration, perception, collision avoidance, stacking control, safety monitoring, evaluation and manuscript preparation. Wang Jun is also listed as a project participant.
 
 </div>
