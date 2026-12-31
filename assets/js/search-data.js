@@ -131,6 +131,11 @@ ninja.data = [{
           description: "A modular robot and simulation platform for hands-on robotics and automation education.",
           section: "Projects",handler: () => {
               window.location.href = "/projects/roman-edu/";
+            },},{id: "projects-smt-reel-picking-vision-guided-robotic-arm",
+          title: 'SMT Reel Picking — Vision-guided Robotic Arm',
+          description: "A wrist-camera-guided arm picks closely spaced SMT reels and stacks them flat.",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/smt-reel-picking/";
             },},{id: "projects-therm3d-3d-thermal-inspection-of-power-equipment",
           title: 'Therm3D — 3D Thermal Inspection of Power Equipment',
           description: "Align visible, infrared and LiDAR data to inspect heat patterns on individual power assets.",
