@@ -789,11 +789,16 @@ ul.task-list input[type="checkbox"] {
     overflow: hidden;
   }
 
-  .project-video__frame iframe {
+  .project-video__frame iframe,
+  .project-video__frame video {
     border: 0;
     display: block;
     height: 100%;
     width: 100%;
+  }
+
+  .project-video__frame video {
+    object-fit: contain;
   }
 
   h2 {
